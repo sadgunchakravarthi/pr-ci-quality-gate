@@ -1,0 +1,22 @@
+# Pull Request CI Quality Gate with Branch Protection
+
+This project demonstrates a production-style pull request quality gate using Git, GitHub, GitHub Actions, pytest, black, ruff, and branch protection.
+
+## Project Goal
+
+The goal is to prevent unsafe or low-quality code from entering the `main` branch.
+
+## Workflow
+
+```text
+Create feature branch
+Make code change
+Run checks locally
+Push feature branch
+Open pull request
+GitHub Actions runs CI
+Fix issues if checks fail
+Require status checks before merge
+Protect main branch
+Merge only after CI is green
+Update local main
