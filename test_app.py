@@ -1,6 +1,6 @@
 import pytest
 
-from app import add, divide, multiply, subtract, validate_number
+from app import add, divide, multiply, power, subtract, validate_number
 
 
 def test_add_two_numbers():
@@ -13,6 +13,10 @@ def test_subtract_two_numbers():
 
 def test_multiply_two_numbers():
     assert multiply(6, 7) == 42
+
+
+def test_power_two_numbers():
+    assert power(2, 3) == 8
 
 
 def test_divide_two_numbers():
