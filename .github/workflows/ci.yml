@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -35,7 +35,7 @@ jobs:
         run: ruff check .
 
       - name: Run tests with Pytest
-        run: pytest --junitxml=test-results/pytest-results.xml
+        run: pytest --junit-xml=test-results/pytest-results.xml
 
       - name: Upload pytest report
         if: always()
