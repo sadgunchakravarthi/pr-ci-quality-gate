@@ -49,4 +49,4 @@ def power(base_number, exponent):
     validate_number(base_number)
     validate_number(exponent)
 
-    return base_number*exponent
+    return base_number * exponent
