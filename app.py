@@ -42,3 +42,11 @@ def divide(first_number, second_number):
         raise ValueError("cannot divide by zero")
 
     return first_number / second_number
+
+
+def power(base_number, exponent):
+    """Return the result of raising a number to a power."""
+    validate_number(base_number)
+    validate_number(exponent)
+
+    return base_number**exponent
